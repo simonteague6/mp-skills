@@ -29,6 +29,17 @@ A plugin updates itself. [skills.sh](https://skills.sh/mattpocock/skills) copies
 ### 1. Get the skills
 
 <details>
+<summary><strong>OpenCode</strong></summary>
+
+```bash
+opencode plugin add github:simonteague6/mp-skills#opencode-plugin
+```
+
+Updates itself by default.
+
+</details>
+
+<details>
 <summary><strong>Claude Code</strong></summary>
 
 ```bash

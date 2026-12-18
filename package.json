@@ -2,12 +2,24 @@
   "name": "mattpocock-skills",
   "version": "1.3.2",
   "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./opencode.ts"
+  },
+  "files": [
+    "opencode.ts",
+    "skills/engineering",
+    "skills/productivity"
+  ],
   "description": "Matt Pocock's agent skills for real engineering",
   "repository": {
     "type": "git",
     "url": "https://github.com/mattpocock/skills"
   },
   "license": "MIT",
+  "dependencies": {
+    "@opencode/plugin": "^2.5.1"
+  },
   "scripts": {
     "changeset": "changeset",
     "version": "changeset version && node scripts/sync-plugin-version.mjs",
